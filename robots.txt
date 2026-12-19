@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Host: https://pekarskevitrine.com
+Sitemap: https://pekarskevitrine.com/sitemap.xml
