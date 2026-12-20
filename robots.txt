@@ -1,6 +1,26 @@
+User-Agent: Googlebot
+User-Agent: Googlebot-Image
+User-Agent: Google-Extended
+User-Agent: Bingbot
+User-Agent: DuckDuckBot
+User-Agent: Applebot
+User-Agent: Applebot-Extended
+User-Agent: OAI-SearchBot
+User-Agent: GPTBot
+User-Agent: ChatGPT-User
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: ClaudeBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: anthropic-ai
+User-Agent: CCBot
+Allow: /
+Disallow: /__forms.html
+
 User-Agent: *
 Allow: /
-Disallow: /api/
+Disallow: /__forms.html
 
 Host: https://pekarskevitrine.com
 Sitemap: https://pekarskevitrine.com/sitemap.xml
